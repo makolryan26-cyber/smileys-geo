@@ -1,0 +1,42 @@
+{
+ "id": "mx0so768e278y",
+ "ts": "2026-11-28T19:19:45.589Z",
+ "gps": null,
+ "ipgeo": {
+  "ip": "216.38.230.117",
+  "country": "United States",
+  "country_code": "US",
+  "region": "Illinois",
+  "city": "Chicago",
+  "latitude": 41.8500307,
+  "longitude": -87.6500498,
+  "postal": "60666",
+  "connection": {
+   "asn": 40355,
+   "org": "Sundance International LLC",
+   "isp": "Sundance International LLC",
+   "domain": "sundanceint.com"
+  },
+  "timezone": {
+   "id": "America/Chicago",
+   "abbr": "CST",
+   "is_dst": false,
+   "offset": -21600,
+   "utc": "-06:00"
+  }
+ },
+ "addr": null,
+ "meta": {
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+  "lang": "en-US",
+  "langs": "en-US,en",
+  "platform": "Win32",
+  "cores": 4,
+  "mem": 32,
+  "touch": 0,
+  "screen": "800x600",
+  "dpr": 1,
+  "tz": "UTC",
+  "ref": null
+ }
+}
