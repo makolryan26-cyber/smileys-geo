@@ -1,0 +1,20 @@
+{
+ "id": "mx268h3in0ja7",
+ "ts": "2026-11-29T18:27:12.674Z",
+ "gps": null,
+ "ipgeo": null,
+ "addr": null,
+ "meta": {
+  "ua": "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.8103.78 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)",
+  "lang": "en-US",
+  "langs": "en-US",
+  "platform": "Linux armv8l",
+  "cores": 49,
+  "mem": null,
+  "touch": 1,
+  "screen": "412x732",
+  "dpr": 2.625,
+  "tz": "America/Los_Angeles",
+  "ref": null
+ }
+}
