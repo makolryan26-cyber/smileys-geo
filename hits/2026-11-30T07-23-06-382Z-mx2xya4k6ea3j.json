@@ -1,0 +1,42 @@
+{
+ "id": "mx2xya4k6ea3j",
+ "ts": "2026-11-30T07:23:06.382Z",
+ "gps": null,
+ "ipgeo": {
+  "ip": "2a0a:4cc0:c2:a1de:8b8:bff:fea6:d332",
+  "country": "Germany",
+  "country_code": "DE",
+  "region": "Bavaria",
+  "city": "Nuremberg",
+  "latitude": 49.4542065,
+  "longitude": 11.0775162,
+  "postal": "90331",
+  "connection": {
+   "asn": 197540,
+   "org": "netcup GmbH",
+   "isp": "netcup GmbH",
+   "domain": "netcup.de"
+  },
+  "timezone": {
+   "id": "Europe/Berlin",
+   "abbr": "CET",
+   "is_dst": false,
+   "offset": 3600,
+   "utc": "+01:00"
+  }
+ },
+ "addr": null,
+ "meta": {
+  "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+  "lang": "en-US",
+  "langs": "en-US",
+  "platform": "Linux x86_64",
+  "cores": 8,
+  "mem": 16,
+  "touch": 0,
+  "screen": "1366x768",
+  "dpr": 1,
+  "tz": "America/New_York",
+  "ref": null
+ }
+}
