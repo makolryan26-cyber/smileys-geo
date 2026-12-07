@@ -1,0 +1,42 @@
+{
+ "id": "mxd8hdsmnj3af",
+ "ts": "2026-12-07T12:15:35.994Z",
+ "gps": null,
+ "ipgeo": {
+  "ip": "161.115.234.195",
+  "country": "United States",
+  "country_code": "US",
+  "region": "California",
+  "city": "Los Angeles",
+  "latitude": 34.0522293,
+  "longitude": -118.2436823,
+  "postal": "90096",
+  "connection": {
+   "asn": 6079,
+   "org": "Flux Telecom, LLC",
+   "isp": "RCN",
+   "domain": "fluxtelecom.com"
+  },
+  "timezone": {
+   "id": "America/Los_Angeles",
+   "abbr": "PST",
+   "is_dst": false,
+   "offset": -28800,
+   "utc": "-08:00"
+  }
+ },
+ "addr": null,
+ "meta": {
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:152.0) Gecko/20100101 Firefox/152.0",
+  "lang": "en-CA",
+  "langs": "en-CA,en",
+  "platform": "Win32",
+  "cores": 8,
+  "mem": null,
+  "touch": 0,
+  "screen": "1680x1050",
+  "dpr": 1,
+  "tz": "America/Los_Angeles",
+  "ref": "https://www.google.com/"
+ }
+}
