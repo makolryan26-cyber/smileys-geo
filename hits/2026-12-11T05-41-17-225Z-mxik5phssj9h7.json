@@ -1,0 +1,42 @@
+{
+ "id": "mxik5phssj9h7",
+ "ts": "2026-12-11T05:41:17.225Z",
+ "gps": null,
+ "ipgeo": {
+  "ip": "204.101.161.15",
+  "country": "Canada",
+  "country_code": "CA",
+  "region": "British Columbia",
+  "city": "Burnaby",
+  "latitude": 49.266355,
+  "longitude": -122.9526349,
+  "postal": "V5A",
+  "connection": {
+   "asn": 577,
+   "org": "Bell Canada",
+   "isp": "Bell Canada",
+   "domain": "bell.ca"
+  },
+  "timezone": {
+   "id": "America/Vancouver",
+   "abbr": "PST",
+   "is_dst": false,
+   "offset": -28800,
+   "utc": "-08:00"
+  }
+ },
+ "addr": null,
+ "meta": {
+  "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+  "lang": "en-US",
+  "langs": "en-US,en",
+  "platform": "Linux x86_64",
+  "cores": 16,
+  "mem": null,
+  "touch": 0,
+  "screen": "800x600",
+  "dpr": 1,
+  "tz": "UTC",
+  "ref": null
+ }
+}
