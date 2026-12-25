@@ -1,0 +1,44 @@
+{
+ "id": "my2xjk2abfyfj",
+ "ts": "2026-12-25T11:51:21.745Z",
+ "gps": null,
+ "ipgeo": {
+  "ip": "202.8.43.99",
+  "country": "United States",
+  "country_code": "US",
+  "region": "District of Columbia",
+  "city": "Washington",
+  "latitude": 38.8951121,
+  "longitude": -77.0363706,
+  "postal": "20511",
+  "connection": {
+   "asn": 140577,
+   "org": "Ahrefs Pte Ltd",
+   "isp": "Ahrefs Pte Ltd",
+   "domain": "ahrefs.com",
+   "type": "business",
+   "rir": "apnic"
+  },
+  "timezone": {
+   "id": "America/New_York",
+   "abbr": "EST",
+   "is_dst": false,
+   "offset": -18000,
+   "utc": "-05:00"
+  }
+ },
+ "addr": null,
+ "meta": {
+  "ua": "Mozilla/5.0 (compatible; AhrefsBot/7.0; +http://ahrefs.com/robot/)",
+  "lang": "en-US",
+  "langs": "en-US",
+  "platform": "Linux x86_64",
+  "cores": 32,
+  "mem": 32,
+  "touch": 0,
+  "screen": "800x600",
+  "dpr": 1,
+  "tz": "UTC",
+  "ref": null
+ }
+}
