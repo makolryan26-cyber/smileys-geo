@@ -1,0 +1,44 @@
+{
+ "id": "my3l0vy043hkk",
+ "ts": "2026-12-25T22:48:41.571Z",
+ "gps": null,
+ "ipgeo": {
+  "ip": "2a02:c207:2342:5582::1",
+  "country": "France",
+  "country_code": "FR",
+  "region": "Grand Est",
+  "city": "Lauterbourg",
+  "latitude": 48.9751523,
+  "longitude": 8.1784569,
+  "postal": "67630",
+  "connection": {
+   "asn": 51167,
+   "org": "Contabo GmbH",
+   "isp": "Contabo GmbH",
+   "domain": "contabo.de",
+   "type": "hosting",
+   "rir": "ripe"
+  },
+  "timezone": {
+   "id": "Europe/Paris",
+   "abbr": "CET",
+   "is_dst": false,
+   "offset": 3600,
+   "utc": "+01:00"
+  }
+ },
+ "addr": null,
+ "meta": {
+  "ua": "Mozilla/5.0 (compatible; FossickBot/1.0; +https://fossick.bot)",
+  "lang": "en-US",
+  "langs": "en-US",
+  "platform": "Linux x86_64",
+  "cores": 8,
+  "mem": 16,
+  "touch": 0,
+  "screen": "1280x720",
+  "dpr": 1,
+  "tz": "Europe/Berlin",
+  "ref": null
+ }
+}
