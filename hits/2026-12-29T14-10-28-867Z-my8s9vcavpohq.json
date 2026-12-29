@@ -1,0 +1,44 @@
+{
+ "id": "my8s9vcavpohq",
+ "ts": "2026-12-29T14:10:28.866Z",
+ "gps": null,
+ "ipgeo": {
+  "ip": "209.170.91.200",
+  "country": "United States",
+  "country_code": "US",
+  "region": "Alabama",
+  "city": "Mobile",
+  "latitude": 30.6943642,
+  "longitude": -88.0430538,
+  "postal": "36644",
+  "connection": {
+   "asn": 1299,
+   "org": "Netskope Inc",
+   "isp": "Arelion Sweden AB",
+   "domain": "twelve99.net",
+   "type": "isp",
+   "rir": "ripe"
+  },
+  "timezone": {
+   "id": "America/Chicago",
+   "abbr": "CST",
+   "is_dst": false,
+   "offset": -21600,
+   "utc": "-06:00"
+  }
+ },
+ "addr": null,
+ "meta": {
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/100.0.4896.75 Safari/537.36",
+  "lang": "en-US",
+  "langs": "en-US,en",
+  "platform": "Linux x86_64",
+  "cores": 16,
+  "mem": null,
+  "touch": 0,
+  "screen": "800x600",
+  "dpr": 1,
+  "tz": "UTC",
+  "ref": null
+ }
+}
